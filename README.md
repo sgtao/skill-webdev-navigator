@@ -9,9 +9,28 @@ React・Vue・Node・Python・モノレポなど、フレームワーク・言�
 
 ## インストール
 
-```bash
-cp -r webdev-navigator ~/.claude/skills/
+#### 1. リポジトリをクローン
+
+```sh
+git clone https://github.com/sgtao/skill-webdev-navigator.git
+cd skill-webdev-navigator
 ```
+
+#### 2. インストールスクリプトを実行
+
+```sh
+# Claude Code の場合：スキルフォルダを ~/.claude/skills/ へコピー
+bash scripts/install.sh
+
+# Claude.ai の場合：ZIP ファイルを生成
+bash scripts/install.sh --zip
+```
+
+#### 3. Claude.ai の場合：ZIP をアップロード
+
+生成された ZIP ファイルを [カスタマイズ › スキル](https://claude.ai/customize/skills) に追加してください。
+
+---
 
 ## ファイル構成
 
@@ -29,3 +48,11 @@ webdev-navigator/
 - 「このコードの構成を把握して」→ Deep Scan + 把握サマリー出力
 - 「リファクタリングしたい」→ 改善提案リストを提示（実装は合意後）
 - 「〇〇機能を追加して」→ 計画確認 → 実装 → 品質ゲート検証
+
+## ライセンス
+
+MIT
+
+---
+
+🤖 Built with [Claude.ai](https://claude.ai/)
