@@ -1,0 +1,15 @@
+# 1. Editor / IDE settings
+.DS_Store
+__pycache__/
+.idea/
+.vscode/
+
+# 2. build artifacts
+dist/
+build/
+out/
+
+
+# 3. local settings
+00_references
+.claude/
